@@ -1,0 +1,23 @@
+# Auto detect text files and normalize line endings to LF
+* text=auto eol=lf
+
+# Explicitly declare text files
+*.py text
+*.md text
+*.json text
+*.toml text
+*.txt text
+*.yml text
+*.yaml text
+
+# Denote all files that should not be modified
+*.db binary
+*.pkl binary
+*.npy binary
+*.npz binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.webp binary

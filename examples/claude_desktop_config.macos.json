@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "image-search": {
+      "command": "/Users/USERNAME/local-image-search-mcp/venv/bin/python",
+      "args": [
+        "-m",
+        "image_mcp_server.server"
+      ],
+      "env": {
+        "PYTHONPATH": "/Users/USERNAME/local-image-search-mcp",
+        "DATABASE_PATH": "/Users/USERNAME/local-image-search-mcp/image_search.db",
+        "IMAGE_ANALYSIS_MODE": "local",
+        "LOG_LEVEL": "INFO",
+        "MAX_WORKERS": "4",
+        "BATCH_SIZE": "10"
+      }
+    }
+  }
+}
